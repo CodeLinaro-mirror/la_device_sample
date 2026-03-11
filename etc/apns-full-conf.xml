@@ -19751,6 +19751,32 @@
       user_visible="false"
   />
 
+  <apn carrier="VINOC Internet"
+      carrier_id = "2693"
+      mcc="334"
+      mnc="230"
+      apn="internet"
+      type="default,ia,supl,xcap,dun"
+  />
+
+  <apn carrier="VINOC MMS"
+      carrier_id = "2693"
+      mcc="334"
+      mnc="230"
+      apn="mms"
+      mmsc="http://mms.n3t.mx"
+      type="mms"
+  />
+
+  <apn carrier="VINOC IMS"
+      carrier_id = "2693"
+      mcc="334"
+      mnc="230"
+      apn="ims"
+      type="ims"
+      user_visible="false"
+  />
+
   <apn carrier="INTERNET Digicel"
       carrier_id = "1577"
       mcc="338"

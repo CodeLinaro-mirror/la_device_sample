@@ -39281,13 +39281,14 @@
   />
 
   <apn carrier="Vivo Emergency"
-    carrier_id="530"
-    mcc="724"
-    mnc="06"
-    apn="ims.sos"
-    protocol="IPV4V6"
-    roaming_protocol="IP"
-    type="emergency"
+      carrier_id = "530"
+      mcc="724"
+      mnc="06"
+      apn="ims.sos"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+      type="emergency"
+      user_editable="false"
   />
 
   <apn carrier="SCTL MMS"
@@ -39363,13 +39364,14 @@
   />
 
   <apn carrier="Vivo Emergency"
-    carrier_id="530"
-    mcc="724"
-    mnc="10"
-    apn="ims.sos"
-    protocol="IPV4V6"
-    roaming_protocol="IP"
-    type="emergency"
+      carrier_id = "530"
+      mcc="724"
+      mnc="10"
+      apn="ims.sos"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+      type="emergency"
+      user_editable="false"
   />
 
   <apn carrier="Vivo MMS"
@@ -39422,13 +39424,14 @@
   />
 
   <apn carrier="Vivo Emergency"
-    carrier_id="530"
-    mcc="724"
-    mnc="11"
-    apn="ims.sos"
-    protocol="IPV4V6"
-    roaming_protocol="IP"
-    type="emergency"
+      carrier_id = "530"
+      mcc="724"
+      mnc="11"
+      apn="ims.sos"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+      type="emergency"
+      user_editable="false"
   />
 
   <apn carrier='Sercomtel:Dados'
@@ -39618,13 +39621,14 @@
   />
 
   <apn carrier="Vivo Emergency"
-    carrier_id="530"
-    mcc="724"
-    mnc="23"
-    apn="ims.sos"
-    protocol="IPV4V6"
-    roaming_protocol="IP"
-    type="emergency"
+      carrier_id = "530"
+      mcc="724"
+      mnc="23"
+      apn="ims.sos"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+      type="emergency"
+      user_editable="false"
   />
 
   <apn carrier="Oi Internet"

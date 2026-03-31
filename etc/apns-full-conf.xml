@@ -1876,18 +1876,7 @@
       mmsport="8080"
       type="default,mms,supl,xcap"
       protocol="IPV4V6"
-      roaming_protocol="IPV4V6"
-  />
-
-  <apn carrier="SFR option Modem"
-      carrier_id = "27"
-      mcc="208"
-      mnc="10"
-      apn="websfr"
-      authtype="0"
-      type="dun"
-      protocol="IPV4V6"
-      roaming_protocol="IPV4V6"
+      roaming_protocol="IP"
   />
 
   <apn carrier="SFR IMS"

@@ -7694,26 +7694,6 @@
       user_visible="false"
   />
 
-  <apn carrier="eRate Internet"
-      carrier_id = "2524"
-      mcc="242"
-      mnc="15"
-      mvno_match_data="0E"
-      mvno_type="gid"
-      apn="internet"
-      type="default,supl,ims,ia"
-  />
-
-  <apn carrier="eRate MMS"
-      carrier_id = "2524"
-      mcc="242"
-      mnc="15"
-      mmsc="http://mms.media"
-      apn="mms"
-      mvno_match_data="0E"
-      mvno_type="gid"
-      type="mms"
-  />
 
   <apn carrier="Lycamobile"
       mcc="242"
@@ -41432,6 +41412,19 @@
       mmsc="http://mms.mnc340.mcc313.pub.3gppnetwork.org/mmsc"
       authtype="0"
       user_visible="false"
+  />
+
+  <apn carrier="Telavox"
+      carrier_id="2524"
+      apn="internet"
+      type="default,supl"
+  />
+
+  <apn carrier="Telavox MMS"
+      carrier_id="2524"
+      mmsc="http://mms.media"
+      apn="mms"
+      type="mms"
   />
 
   <apn carrier="Dish-ATT internet"

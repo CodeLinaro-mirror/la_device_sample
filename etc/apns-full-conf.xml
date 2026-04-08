@@ -14695,36 +14695,6 @@
       network_type_bitmask="13"
   />
 
-  <apn carrier="Internet"
-      carrier_id = "1821"
-      mcc="310"
-      mnc="840"
-      apn="isp"
-      type="default,ia,supl"
-  />
-
-  <apn carrier="MMS"
-      carrier_id = "1821"
-      mcc="310"
-      mnc="840"
-      apn="mms"
-      mmsc="http://mms.edgemobile.net/mmsc"
-      mmsproxy="12.108.12.13"
-      mmsport="3128"
-      type="mms"
-  />
-
-  <apn carrier="Edge MMS Prepay"
-      carrier_id = "1821"
-      mcc="310"
-      mnc="840"
-      apn="ppmms"
-      mmsc="http://mms.edgemobile.net/mmsc"
-      mmsproxy="12.108.12.13"
-      mmsport="3128"
-      type="mms"
-  />
-
   <apn carrier="DTC dtcwap"
       carrier_id = "1825"
       mcc="310"
@@ -40912,6 +40882,22 @@
       protocol="IPV4V6"
       roaming_protocol="IPV4V6"
       user_visible="false"
+  />
+
+  <apn carrier="Connect"
+      carrier_id="1821"
+      apn="globaldata"
+      type="default,ia"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+  />
+
+  <apn carrier="Connect IMS"
+      carrier_id="1821"
+      apn="ims"
+      type="ims"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
   />
 
   <apn carrier="Pure Talk internet"

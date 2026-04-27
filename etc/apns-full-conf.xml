@@ -18727,6 +18727,27 @@
       type="default,ia"
   />
 
+  <apn carrier="OptimERA Wireless"
+      carrier_id="2505"
+      mcc="313"
+      mnc="380"
+      apn="internet"
+      type="default,supl,mms"
+      mmsc="http://mms.optimerawireless.mobi"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+  />
+
+  <apn carrier="OptimERA Wireless"
+      carrier_id="2505"
+      mcc="313"
+      mnc="380"
+      apn="ims"
+      type="ims"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+  />
+
   <apn carrier="MobileUC IMS"
       carrier_id = "10030"
       mcc="313"

@@ -42603,6 +42603,45 @@
       user_visible="false"
   />
 
+  <apn carrier="Cricket 5G SA"
+      carrier_id = "10038"
+      apn="5gcndo"
+      type="default,mms,supl,fota"
+      mmsc="http://mmsc.mobile.att.net"
+      mmsproxy="proxy.mobile.att.net"
+      mmsport="80"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+      user_editable="false"
+  />
+
+  <apn carrier="Cricket 5G SA IMS"
+      carrier_id = "10038"
+      apn="ims"
+      type="ims"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+      user_visible="false"
+  />
+
+  <apn carrier="Cricket 5G SA Hotspot"
+      carrier_id = "10038"
+      apn="5gcmht"
+      type="dun"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+      user_visible="false"
+  />
+
+  <apn carrier="Cricket 5G SA XCAP"
+      carrier_id = "10038"
+      apn="5gcndo"
+      type="xcap"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+      user_visible="false"
+  />
+
   <apn carrier="Ultra"
       carrier_id = "10040"
       apn="iot.ultra"

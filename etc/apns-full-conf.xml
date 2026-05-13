@@ -41145,6 +41145,45 @@
       user_visible="false"
   />
 
+  <apn carrier="ATT FirstNet-Phone 5G"
+      carrier_id = "2120"
+      apn="firstnet-5gcphone"
+      type="default,mms,supl,fota"
+      mmsc="http://mmsc.mobile.att.net"
+      mmsproxy="proxy.mobile.att.net"
+      mmsport="80"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+      user_editable="false"
+  />
+
+  <apn carrier="ATT FirstNet 5G IMS"
+      carrier_id = "2120"
+      apn="ims"
+      type="ims"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+      user_visible="false"
+  />
+
+  <apn carrier="ATT FirstNet 5G Hotspot"
+      carrier_id = "2120"
+      apn="firstnet-5gchotspot"
+      type="dun"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+      user_visible="false"
+  />
+
+  <apn carrier="ATT FirstNet 5G XCAP"
+      carrier_id = "2120"
+      apn="firstnet-5gcphone"
+      type="xcap"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+      user_visible="false"
+  />
+
   <apn carrier="Swisscom Services"
       carrier_id = "2366"
       apn="gprs.swisscom.ch"

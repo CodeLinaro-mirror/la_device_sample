@@ -39942,6 +39942,14 @@
       type="default,ia,supl"
   />
 
+  <apn carrier="Mundo Movil"
+      mcc="730"
+      mnc="28"
+      apn="internet.mundopacifico.cl"
+      authtype="1"
+      type="default,supl,dun"
+  />
+
   <apn carrier="Movistar INTERNET"
       mcc="732"
       mnc="12"

@@ -42286,6 +42286,30 @@
       protocol="IPV4V6"
    />
 
+  <apn carrier="Popcorn"
+      carrier_id="2664"
+      apn="popcorn"
+      type="default,xcap"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+  />
+
+  <apn carrier="Popcorn Hotspot"
+      carrier_id="2664"
+      apn="hotspot"
+      type="dun"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+  />
+
+  <apn carrier="Popcorn IMS"
+      carrier_id="2664"
+      apn="ims"
+      type="ims"
+      protocol="IPV4V6"
+      roaming_protocol="IPV4V6"
+  />
+
   <apn carrier="Cape"
       carrier_id="2670"
       apn="chesapeake"

@@ -5659,6 +5659,39 @@
       mvno_match_data="Jump"
   />
 
+  <apn carrier="KORE Super SIM"
+      mcc="234"
+      mnc="10"
+      apn="super"
+      type="default,ia"
+      protocol="IP"
+      roaming_protocol="IP"
+      mvno_type="spn"
+      mvno_match_data="KORE Super SIM"
+  />
+
+  <apn carrier="KORE Super SIM"
+      mcc="234"
+      mnc="10"
+      apn="super"
+      type="default,ia"
+      protocol="IP"
+      roaming_protocol="IP"
+      mvno_type="spn"
+      mvno_match_data="Twilio"
+  />
+
+  <apn carrier="KORE"
+      mcc="234"
+      mnc="10"
+      apn="data.apn.name"
+      type="default,ia"
+      protocol="IP"
+      roaming_protocol="IP"
+      mvno_type="spn"
+      mvno_match_data="KORE"
+  />
+
   <apn carrier="o2 Mobile Web"
       carrier_id = "1492"
       mcc="234"
@@ -40215,6 +40248,39 @@
       authtype="1"
       mvno_match_data="Virgin Mobile"
       mvno_type="spn"
+  />
+
+  <apn carrier="KORE Super SIM"
+      mcc="732"
+      mnc="123"
+      apn="super"
+      type="default,ia"
+      protocol="IP"
+      roaming_protocol="IP"
+      mvno_type="spn"
+      mvno_match_data="KORE Super SIM"
+  />
+
+  <apn carrier="KORE Super SIM"
+      mcc="732"
+      mnc="123"
+      apn="super"
+      type="default,ia"
+      protocol="IP"
+      roaming_protocol="IP"
+      mvno_type="spn"
+      mvno_match_data="Twilio"
+  />
+
+  <apn carrier="KORE"
+      mcc="732"
+      mnc="123"
+      apn="data.apn.name"
+      type="default,ia"
+      protocol="IP"
+      roaming_protocol="IP"
+      mvno_type="spn"
+      mvno_match_data="KORE"
   />
 
   <apn carrier="Avantel"

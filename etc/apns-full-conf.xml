@@ -8794,6 +8794,14 @@
       type="mms"
   />
 
+  <apn carrier="BakhmutTelecom internet"
+      carrier_id = "2695"
+      mcc="255"
+      mnc="702"
+      apn="internet"
+      type="default,ia,supl"
+  />
+
   <apn carrier="Velcom Internet"
       carrier_id = "568"
       mcc="257"
